@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "toolsets": {
+    "Agent Portfolios": "agent-portfolios",
+    "Balances": "balances",
+    "Beta examples": "beta-examples",
+    "Cash Accounts": "cash-accounts",
+    "Clubs": "clubs",
+    "Copy Trading": "copy-trading",
+    "Copy Trading - Demo": "copy-trading-demo",
+    "Identity": "identity",
+    "Market Data": "market-data",
+    "Notifications": "notifications",
+    "PI Data": "pi-data",
+    "PortfolioSearch": "portfolio-search",
+    "Price Alerts": "price-alerts",
+    "Rankings": "rankings",
+    "SSO - Applications": "sso-applications",
+    "SSO - Scopes": "sso-scopes",
+    "Sub-Accounts": "sub-accounts",
+    "Sub-Accounts - eToro Trading": "sub-accounts-etoro-trading",
+    "Top Assets": "top-assets",
+    "Trading - Demo": "trading-demo",
+    "Trading - Real": "trading-real",
+    "Transfer": "transfer",
+    "User Stats": "user-stats",
+    "Users Info": "users-info",
+    "Watchlists": "watchlists"
+  },
+  "readOnlyOperations": [
+    "postAggregatedPortfolio",
+    "postAggregatedPortfolioDemo"
+  ],
+  "realMoneyMutationOperations": [
+    "postMoneyTransfer",
+    "createSubAccountMoneyTransfer",
+    "createTradingExecutionOrdersV3",
+    "deleteTradingExecutionOrdersByOrderIdV3"
+  ],
+  "replacements": {
+    "createAgentPortfolios": "createAgentPortfoliosV2",
+    "createAgentPortfoliosByAgentPortfolioIdUserTokens": "createAgentPortfoliosByAgentPortfolioIdUserTokensV2",
+    "updateAgentPortfoliosByAgentPortfolioIdUserTokensByUserTokenId": "updateAgentPortfoliosByAgentPortfolioIdUserTokensByUserTokenIdV2"
+  }
+}

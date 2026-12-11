@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "retrievedAt": "2026-12-21T13:10:21.673Z",
+  "sources": {
+    "swagger": {
+      "id": "swagger",
+      "file": "etoro.swagger.json",
+      "url": "https://public-api.etoro.com/swagger/swagger.json",
+      "apiVersion": "v1.479.0",
+      "openApiVersion": "3.0.1",
+      "operations": 153,
+      "rawSha256": "c7cc71b1cbb5189f22aeb78f5f33a115b3c4296880511ce91de60d04de777bb7",
+      "canonicalSha256": "1bf06a4ae4140056812e10c0dac99ded0e622a9927778de0fbb9567fe4d48abc"
+    },
+    "core": {
+      "id": "core",
+      "file": "etoro.core.json",
+      "url": "https://api-portal.etoro.com/api-reference/openapi.json",
+      "apiVersion": "v1.471.0",
+      "openApiVersion": "3.0.1",
+      "operations": 136,
+      "rawSha256": "957519edfe48d0fab69fb4d11b04821ade5773bb0b74c4d8baa7fc138b874dbe",
+      "canonicalSha256": "7c86692d1512483309c4698c3381069846955eaa13887c105f2324ab44522a4a"
+    },
+    "deprecated": {
+      "id": "deprecated",
+      "file": "etoro.deprecated.json",
+      "url": "https://api-portal.etoro.com/api-reference/deprecated-openapi.json",
+      "apiVersion": "v1.471.0",
+      "openApiVersion": "3.0.1",
+      "operations": 15,
+      "rawSha256": "f634c0c399701b4d5c21aca2ef5fef6f796d2f00f8d624f97e0bbfb3e0b92a26",
+      "canonicalSha256": "0bbcd3712bf3e34f23773d53590c5ba65af303892a218360516621203bcc6501"
+    }
+  }
+}
